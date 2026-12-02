@@ -7,11 +7,11 @@
 
 # Inherit from device tree
 $(call inherit-product, device/lge/alphaplus/device.mk)
-$(call inherit-product, vendor/infinity/config/common_full_phone.mk)
+$(call inherit-product, vendor/crdroid/config/common_full_phone.mk)
 
 # Infinity X flags
-INFINITY_BUILD_TYPE := Unofficial
-INFINITY_MAINTAINER := protpr0t
+CRDROID_BUILD_TYPE := Unofficial
+CRDROID_MAINTAINER := protpr0t
 TARGET_SUPPORTS_BLUR := true
 TARGET_HAS_UDFPS := false
 WITH_GAPPS := true
@@ -23,7 +23,7 @@ TARGET_ENABLE_BLUR := true
 # Bypass Charging / Power Node Configuration
 TARGET_POWER_BYPASS_NODE := "/sys/class/power_supply/battery/charging_enabled 0 1"
 WITH_SU := true
-BYPASS_CHARGE_SUPPORTED := true
+BYPASS_CHARGING_SUPPORTED := true
 
 # Other device flags
 PRODUCT_NO_CAMERA := false
@@ -35,7 +35,7 @@ TARGET_SCREEN_HEIGHT := 2340
 TARGET_SCREEN_WIDTH := 1080
 
 # Device Identifiers (Must come after all product inclusions)
-PRODUCT_NAME := infinity_alphaplus
+PRODUCT_NAME := crdroid_alphaplus
 PRODUCT_DEVICE := alphaplus
 PRODUCT_MANUFACTURER := LGE
 PRODUCT_BRAND := LGE
