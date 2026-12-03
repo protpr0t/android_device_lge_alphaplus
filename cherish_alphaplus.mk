@@ -11,6 +11,10 @@ $(call inherit-product, vendor/cherish/config/common_full_phone.mk)
 
 # Cherish OS flags
 CHERISH_BUILD_TYPE := Unofficial
+
+PRODUCT_SYSTEM_DEFAULT_PROPERTIES += \
+    ro.cherish.maintainer=protpr0t
+
 CHERISH_MAINTAINER := protpr0t
 TARGET_SUPPORTS_BLUR := true
 TARGET_HAS_UDFPS := false
