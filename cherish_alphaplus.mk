@@ -9,7 +9,7 @@
 $(call inherit-product, device/lge/alphaplus/device.mk)
 $(call inherit-product, vendor/cherish/config/common_full_phone.mk)
 
-# Infinity X flags
+# Cherish OS flags
 CHERISH_BUILD_TYPE := Unofficial
 CHERISH_MAINTAINER := protpr0t
 TARGET_SUPPORTS_BLUR := true
