@@ -10,6 +10,12 @@ $(call inherit-product, device/lge/alphaplus/device.mk)
 # Inherit some common Lineage stuff.
 $(call inherit-product, vendor/matrixx/config/common_full_phone.mk)
 
+$(call soong_config_set,surfaceflinger,frame_rate_category_high,60)
+$(call soong_config_set,surfaceflinger,frame_rate_category_min,60)
+
+SURFACE_FLINGER_BOOST := true
+TARGET_OPTIMIZED_DEXOPT := true
+
 # matrixx-Flags
 MATRIXX_BUILD_TYPE := UNOFFICIAL
 MATRIXX_MAINTAINER := protpr0t
