@@ -5,9 +5,9 @@
 #
 
 PRODUCT_MAKEFILES := \
-    $(LOCAL_DIR)/alpha_alphaplus.mk
+    $(LOCAL_DIR)/matrixx_alphaplus.mk
 
 COMMON_LUNCH_CHOICES := \
-    alpha_alphaplus-userdebug \
-    alpha_alphaplus-user \
-    alpha_alphaplus-eng
+    matrixx_alphaplus-userdebug \
+    matrixx_alphaplus-user \
+    matrixx_alphaplus-eng
